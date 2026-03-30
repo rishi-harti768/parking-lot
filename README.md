@@ -535,5 +535,3 @@ These would require minimal changes due to SRP and OCP:
 - **Clean Code**: Short classes, focused responsibilities, explicit naming
 
 ---
-
-**Built with ❤️ for interview-level low-level system design**
